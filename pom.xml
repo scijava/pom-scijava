@@ -2516,7 +2516,7 @@
 		<org.tukaani.xz.version>${xz.version}</org.tukaani.xz.version>
 
 		<!-- Zstd-jni - https://github.com/luben/zstd-jni -->
-		<zstd-jni.version>1.5.7-4</zstd-jni.version>
+		<zstd-jni.version>1.6.0-1</zstd-jni.version>
 		<com.github.luben.zstd-jni.version>${zstd-jni.version}</com.github.luben.zstd-jni.version>
 	</properties>
 
