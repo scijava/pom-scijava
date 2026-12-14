@@ -2199,7 +2199,7 @@
 		<joda-time.joda-time.version>${joda-time.version}</joda-time.joda-time.version>
 
 		<!-- JOCL - http://www.jocl.org -->
-		<jocl.version>2.0.5</jocl.version>
+		<jocl.version>2.0.6</jocl.version>
 		<org.jocl.jocl.version>${jocl.version}</org.jocl.jocl.version>
 
 		<!-- JogAmp - https://jogamp.org/ -->
