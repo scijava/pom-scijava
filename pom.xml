@@ -330,7 +330,7 @@
 		<scijava-concurrent.version>1.0.0</scijava-concurrent.version>
 		<scijava-discovery.version>1.0.0</scijava-discovery.version>
 		<scijava-function.version>1.0.0</scijava-function.version>
-		<scijava-legacy.version>1.0.0</scijava-legacy.version>
+		<scijava-legacy.version>1.0.1</scijava-legacy.version>
 		<scijava-meta.version>1.0.0</scijava-meta.version>
 		<scijava-ops-api.version>1.0.0</scijava-ops-api.version>
 		<scijava-ops-engine.version>1.0.0</scijava-ops-engine.version>
