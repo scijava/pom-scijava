@@ -117,6 +117,13 @@ excludes = [
   # See WARNING block in pom-scijava's pom.xml for details.
   "net.imagej:imagej-server",
   "org.apache.spark:spark-core_2.11",
+  # NB: algart-tiff depends on com.github.jai-imageio:jai-imageio-jpeg2000,
+  # whose jj2000 classes clash with org.openmicroscopy:ome-jai, which
+  # Bio-Formats needs (via ome-codecs). The two are different forks of
+  # JJ2000, so neither can replace the other. No managed component uses
+  # algart-tiff, so only the melt puts both on one classpath.
+  # See: https://github.com/ome/ome-jai/issues/10
+  "net.algart:algart-tiff",
   # NB: Skip alternate flavors of other managed components.
   "org.jogamp.gluegen:gluegen",     # uberjar flavor of gluegen-rt
   "org.jogamp.jogl:jogl-all-noawt", # slimmed down flavor of jogl-all
