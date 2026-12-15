@@ -1296,6 +1296,19 @@
 		<org.embl.mobie.mobie-io.version>${mobie-io.version}</org.embl.mobie.mobie-io.version>
 		<org.embl.mobie.mobie-viewer-fiji.version>${mobie-viewer-fiji.version}</org.embl.mobie.mobie-viewer-fiji.version>
 
+		<!-- OME-Zarr - https://github.com/BioImageTools/ome-zarr-fiji-java -->
+		<ome-zarr.version>0.11.4</ome-zarr.version>
+		<ome-zarr-fiji.version>${ome-zarr.version}</ome-zarr-fiji.version>
+		<ome-zarr-fiji-ui.version>${ome-zarr.version}</ome-zarr-fiji-ui.version>
+		<ome-zarr-imglib2.version>${ome-zarr.version}</ome-zarr-imglib2.version>
+		<ome-zarr-n5.version>${ome-zarr.version}</ome-zarr-n5.version>
+		<ome-zarr-zarrjava.version>${ome-zarr.version}</ome-zarr-zarrjava.version>
+		<ome.zarr.ome-zarr-fiji.version>${ome-zarr-fiji.version}</ome.zarr.ome-zarr-fiji.version>
+		<ome.zarr.ome-zarr-fiji-ui.version>${ome-zarr-fiji-ui.version}</ome.zarr.ome-zarr-fiji-ui.version>
+		<ome.zarr.ome-zarr-imglib2.version>${ome-zarr-imglib2.version}</ome.zarr.ome-zarr-imglib2.version>
+		<ome.zarr.ome-zarr-n5.version>${ome-zarr-n5.version}</ome.zarr.ome-zarr-n5.version>
+		<ome.zarr.ome-zarr-zarrjava.version>${ome-zarr-zarrjava.version}</ome.zarr.ome-zarr-zarrjava.version>
+
 		<!-- Open Microscopy Environment - https://github.com/ome -->
 
 		<!-- Zeroc software - https://zeroc.com/ -->
@@ -1627,6 +1640,10 @@
 		<jblosc.version>1.0.1</jblosc.version>
 		<org.lasersonlab.jblosc.version>${jblosc.version}</org.lasersonlab.jblosc.version>
 
+		<!-- Blosc Java - https://github.com/scalableminds/blosc-java -->
+		<blosc-java.version>0.3-1.21.6</blosc-java.version>
+		<com.scalableminds.blosc-java.version>${blosc-java.version}</com.scalableminds.blosc-java.version>
+
 		<!-- BridJ - https://github.com/nativelibs4java/BridJ -->
 		<bridj.version>0.7.0</bridj.version>
 		<com.nativelibs4java.bridj.version>${bridj.version}</com.nativelibs4java.bridj.version>
@@ -1923,12 +1940,14 @@
 		<jackson-dataformat-cbor.version>${jackson.version}</jackson-dataformat-cbor.version>
 		<jackson-dataformat-smile.version>${jackson.version}</jackson-dataformat-smile.version>
 		<jackson-dataformat-yaml.version>${jackson.version}</jackson-dataformat-yaml.version>
+		<jackson-datatype-jdk8.version>${jackson.version}</jackson-datatype-jdk8.version>
 		<com.fasterxml.jackson.core.jackson-annotations.version>${jackson-annotations.version}</com.fasterxml.jackson.core.jackson-annotations.version>
 		<com.fasterxml.jackson.core.jackson-core.version>${jackson-core.version}</com.fasterxml.jackson.core.jackson-core.version>
 		<com.fasterxml.jackson.core.jackson-databind.version>${jackson-databind.version}</com.fasterxml.jackson.core.jackson-databind.version>
 		<com.fasterxml.jackson.dataformat.jackson-dataformat-cbor.version>${jackson-dataformat-cbor.version}</com.fasterxml.jackson.dataformat.jackson-dataformat-cbor.version>
 		<com.fasterxml.jackson.dataformat.jackson-dataformat-smile.version>${jackson-dataformat-smile.version}</com.fasterxml.jackson.dataformat.jackson-dataformat-smile.version>
 		<com.fasterxml.jackson.dataformat.jackson-dataformat-yaml.version>${jackson-dataformat-yaml.version}</com.fasterxml.jackson.dataformat.jackson-dataformat-yaml.version>
+		<com.fasterxml.jackson.datatype.jackson-datatype-jdk8.version>${jackson-datatype-jdk8.version}</com.fasterxml.jackson.datatype.jackson-datatype-jdk8.version>
 
 		<!-- Java Advanced Imaging - https://java.net/projects/jai-core -->
 		<jai.version>1.1.3</jai.version>
@@ -2514,6 +2533,10 @@
 		<!-- XZ for Java - https://tukaani.org/xz/java.html -->
 		<xz.version>1.10</xz.version>
 		<org.tukaani.xz.version>${xz.version}</org.tukaani.xz.version>
+
+		<!-- zarr-java - https://github.com/zarr-developers/zarr-java -->
+		<zarr-java.version>0.6.0</zarr-java.version>
+		<dev.zarr.zarr-java.version>${zarr-java.version}</dev.zarr.zarr-java.version>
 
 		<!-- Zstd-jni - https://github.com/luben/zstd-jni -->
 		<zstd-jni.version>1.6.0-1</zstd-jni.version>
@@ -4193,6 +4216,33 @@
 				<version>${org.embl.mobie.mobie-viewer-fiji.version}</version>
 			</dependency>
 
+			<!-- OME-Zarr - https://github.com/BioImageTools/ome-zarr-fiji-java -->
+			<dependency>
+				<groupId>ome.zarr</groupId>
+				<artifactId>ome-zarr-fiji</artifactId>
+				<version>${ome.zarr.ome-zarr-fiji.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ome.zarr</groupId>
+				<artifactId>ome-zarr-fiji-ui</artifactId>
+				<version>${ome.zarr.ome-zarr-fiji-ui.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ome.zarr</groupId>
+				<artifactId>ome-zarr-imglib2</artifactId>
+				<version>${ome.zarr.ome-zarr-imglib2.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ome.zarr</groupId>
+				<artifactId>ome-zarr-n5</artifactId>
+				<version>${ome.zarr.ome-zarr-n5.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ome.zarr</groupId>
+				<artifactId>ome-zarr-zarrjava</artifactId>
+				<version>${ome.zarr.ome-zarr-zarrjava.version}</version>
+			</dependency>
+
 			<!-- Open Microscopy Environment - https://github.com/ome -->
 
 			<!-- Zeroc software - https://zeroc.com/ -->
@@ -5062,6 +5112,13 @@
 				<version>${org.lasersonlab.jblosc.version}</version>
 			</dependency>
 
+			<!-- Blosc Java - https://github.com/scalableminds/blosc-java -->
+			<dependency>
+				<groupId>com.scalableminds</groupId>
+				<artifactId>blosc-java</artifactId>
+				<version>${com.scalableminds.blosc-java.version}</version>
+			</dependency>
+
 			<!-- BridJ - https://github.com/nativelibs4java/BridJ -->
 			<dependency>
 				<groupId>com.nativelibs4java</groupId>
@@ -5686,6 +5743,11 @@
 				<groupId>com.fasterxml.jackson.dataformat</groupId>
 				<artifactId>jackson-dataformat-yaml</artifactId>
 				<version>${com.fasterxml.jackson.dataformat.jackson-dataformat-yaml.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>com.fasterxml.jackson.datatype</groupId>
+				<artifactId>jackson-datatype-jdk8</artifactId>
+				<version>${com.fasterxml.jackson.datatype.jackson-datatype-jdk8.version}</version>
 			</dependency>
 
 			<!-- Java Advanced Imaging - https://java.net/projects/jai-core -->
@@ -7049,6 +7111,13 @@
 				<groupId>org.tukaani</groupId>
 				<artifactId>xz</artifactId>
 				<version>${org.tukaani.xz.version}</version>
+			</dependency>
+
+			<!-- zarr-java - https://github.com/zarr-developers/zarr-java -->
+			<dependency>
+				<groupId>dev.zarr</groupId>
+				<artifactId>zarr-java</artifactId>
+				<version>${dev.zarr.zarr-java.version}</version>
 			</dependency>
 
 			<!-- Zstd-jni - https://github.com/luben/zstd-jni -->
