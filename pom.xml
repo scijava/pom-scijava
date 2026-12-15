@@ -6891,6 +6891,25 @@
 				<groupId>com.fifesoft</groupId>
 				<artifactId>languagesupport</artifactId>
 				<version>${com.fifesoft.languagesupport.version}</version>
+				<!--
+				languagesupport depends on rhino-all, which contains the classes of
+				rhino, rhino-tools and rhino-xml, but also depends on those three.
+				Exclude them so each Rhino class is on the classpath only once.
+				-->
+				<exclusions>
+					<exclusion>
+						<groupId>org.mozilla</groupId>
+						<artifactId>rhino</artifactId>
+					</exclusion>
+					<exclusion>
+						<groupId>org.mozilla</groupId>
+						<artifactId>rhino-tools</artifactId>
+					</exclusion>
+					<exclusion>
+						<groupId>org.mozilla</groupId>
+						<artifactId>rhino-xml</artifactId>
+					</exclusion>
+				</exclusions>
 			</dependency>
 
 			<!-- SLF4J - https://www.slf4j.org/ -->
