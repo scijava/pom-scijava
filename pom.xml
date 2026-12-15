@@ -2381,6 +2381,11 @@
 		<mockito-core.version>${mockito.version}</mockito-core.version>
 		<org.mockito.mockito-core.version>${mockito-core.version}</org.mockito.mockito-core.version>
 
+		<!-- NetCDF-Java - https://github.com/Unidata/netcdf-java -->
+		<!-- NB: Follow Bio-Formats, which is tested with this version. -->
+		<cdm-core.version>5.6.0</cdm-core.version>
+		<edu.ucar.cdm-core.version>${cdm-core.version}</edu.ucar.cdm-core.version>
+
 		<!-- Objenesis - http://objenesis.org/ -->
 		<objenesis.version>3.4</objenesis.version>
 		<org.objenesis.objenesis.version>${objenesis.version}</org.objenesis.objenesis.version>
@@ -6782,6 +6787,13 @@
 				<groupId>edu.mines</groupId>
 				<artifactId>mines-jtk</artifactId>
 				<version>${edu.mines.mines-jtk.version}</version>
+			</dependency>
+
+			<!-- NetCDF-Java - https://github.com/Unidata/netcdf-java -->
+			<dependency>
+				<groupId>edu.ucar</groupId>
+				<artifactId>cdm-core</artifactId>
+				<version>${edu.ucar.cdm-core.version}</version>
 			</dependency>
 
 			<!-- Objenesis - http://objenesis.org/ -->
