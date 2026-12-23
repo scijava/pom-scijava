@@ -286,12 +286,21 @@ ci-build = "build-main"
 [components."net.imglib2:imglib2-algorithm-fft"]
 last-vetted = "20230309000000"
 
+[components."net.imglib2:imglib2-label-multisets"]
+# NOTE: Using the release flag disallows access to sun.misc.Unsafe.
+properties = { "maven.compiler.release" = "" }
+
 [components."net.imglib2:imglib2-mesh"]
 # NOTE: Workaround for: error: Could not load processor class file due to
 # 'org/scijava/ops/indexer/OpImplNoteParser has been compiled by a more recent
 # version of the Java Runtime (class file version 55.0), this version of the
 # Java Runtime only recognizes class file versions up to 52.0'.
 java-version = 11
+
+[components."net.imglib2:imglib2-unsafe"]
+# NOTE: Using the release flag disallows access to sun.misc.Unsafe.
+# And maven-compiler-plugin 3.8.1 fails to parse an empty release value.
+properties = { "maven.compiler.release" = "", "maven-compiler-plugin.version" = "3.14.0" }
 
 [components."net.preibisch:multiview-simulation"]
 ci-build = "build-main"
