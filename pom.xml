@@ -330,7 +330,7 @@
 		<scijava-concurrent.version>1.0.0</scijava-concurrent.version>
 		<scijava-discovery.version>1.0.0</scijava-discovery.version>
 		<scijava-function.version>1.0.0</scijava-function.version>
-		<scijava-legacy.version>1.0.0</scijava-legacy.version>
+		<scijava-legacy.version>1.0.1</scijava-legacy.version>
 		<scijava-meta.version>1.0.0</scijava-meta.version>
 		<scijava-ops-api.version>1.0.0</scijava-ops-api.version>
 		<scijava-ops-engine.version>1.0.0</scijava-ops-engine.version>
@@ -411,7 +411,7 @@
 		<org.scijava.scijava-grab.version>${scijava-grab.version}</org.scijava.scijava-grab.version>
 
 		<!-- SciJava I/O: HTTP - https://github.com/scijava/scijava-io-http -->
-		<scijava-io-http.version>0.3.0</scijava-io-http.version>
+		<scijava-io-http.version>1.0.0</scijava-io-http.version>
 		<org.scijava.scijava-io-http.version>${scijava-io-http.version}</org.scijava.scijava-io-http.version>
 
 		<!-- SciJava Java 3D Tools - https://github.com/scijava/scijava-java3d -->
@@ -6891,6 +6891,25 @@
 				<groupId>com.fifesoft</groupId>
 				<artifactId>languagesupport</artifactId>
 				<version>${com.fifesoft.languagesupport.version}</version>
+				<!--
+				languagesupport depends on rhino-all, which contains the classes of
+				rhino, rhino-tools and rhino-xml, but also depends on those three.
+				Exclude them so each Rhino class is on the classpath only once.
+				-->
+				<exclusions>
+					<exclusion>
+						<groupId>org.mozilla</groupId>
+						<artifactId>rhino</artifactId>
+					</exclusion>
+					<exclusion>
+						<groupId>org.mozilla</groupId>
+						<artifactId>rhino-tools</artifactId>
+					</exclusion>
+					<exclusion>
+						<groupId>org.mozilla</groupId>
+						<artifactId>rhino-xml</artifactId>
+					</exclusion>
+				</exclusions>
 			</dependency>
 
 			<!-- SLF4J - https://www.slf4j.org/ -->
